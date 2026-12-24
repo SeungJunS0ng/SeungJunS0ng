@@ -151,7 +151,8 @@
 **Tech**  
 `Kotlin`, `Jetpack Compose`, `Android`, `Room`, `Ktor Client`, `MQTT`, `WorkManager`, `Foreground Service`, `REST API`
 
-[Repository](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS)  
+[Android App](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS/tree/develop/android)  
+[Team Repository](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS)  
 [Project Wiki](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%A3%BC%EC%9A%94-%EB%82%B4%EC%9A%A9)
 
 ---
