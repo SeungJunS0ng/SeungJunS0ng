@@ -132,7 +132,7 @@
 **Tech**  
 `Java`, `Spring Boot`, `Spring Security`, `JWT`, `JPA`, `PostgreSQL`, `Redis`, `MQTT`, `Kafka`, `RabbitMQ`, `WebSocket`, `Docker`, `AWS EC2`, `GitHub Actions`, `MCP`
 
-[Backend Repository](https://github.com/SeungJunS0ng/DashBoard/tree/develop)  
+[Backend Repository](https://github.com/SeungJunS0ng/DashBoard)  
 [Full Stack Repository](https://github.com/jaewoongyoo/2026_Capstone_Team1)  
 [Project Wiki](https://github.com/jaewoongyoo/2026_Capstone_Team1/wiki/%EC%BA%A1%EC%8A%A4%ED%86%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%A2%85-%EC%9C%84%ED%82%A4-%EC%A0%95%EB%A6%AC)
 
