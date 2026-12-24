@@ -66,7 +66,7 @@
 
 ## Featured Projects
 
-### 현대파츠 ERP
+### <img src="https://github.com/user-attachments/assets/4d115746-3919-4c5c-9865-19bbbc1b74d6" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;현대파츠 ERP
 
 > 본사와 지점이 자동차 부품의 주문과 재고를 관리하는 ERP입니다. 5인 팀에서 부품·알림 서비스와 AWS 인프라를 맡았습니다.
 
@@ -83,7 +83,7 @@
 
 ---
 
-### 마중 · Majung
+### <img src="https://raw.githubusercontent.com/majung-team/majung-web/a4f6434a79cc7815b9fe994e916aea4c0779e8e2/favicon.svg" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;마중 · Majung
 
 > 차로 누군가를 데리러 갈 때, 차량 내비게이션의 위치·도착 예정 시간을 기다리는 사람의 휴대폰에 실시간으로 공유하고 탑승 준비 상태와 만날 장소를 주고받는 서비스입니다.
 
@@ -102,7 +102,7 @@
 
 ---
 
-### FleaFlea · 플리플리
+### <img src="https://raw.githubusercontent.com/hyundai-autoever-team3/fleaflea-frontend/8cac4512669335a47ecbaf67c8544c61d217193b/public/mascot/flea.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;FleaFlea · 플리플리
 
 > 지인끼리 플리마켓을 열어 물건을 거래하고, 거래한 물건 기록을 도감처럼 함께 관리하는 서비스입니다.
 
@@ -119,7 +119,7 @@
 
 ---
 
-### Industrial Equipment Monitoring & MCP AI Automation Dashboard
+### <img src="https://raw.githubusercontent.com/jaewoongyoo/2026_Capstone_Team1/fc3075a0376274061367999e9059b7b78266405b/frontend/public/favicon.svg" width="32" align="absmiddle" alt="">&nbsp;&nbsp;Industrial Equipment Monitoring & MCP AI Automation Dashboard
 
 > 공장 설비의 센서 상태를 대시보드에서 실시간으로 확인하고, 자연어 채팅만으로 장비 조회부터 대시보드 위젯 편집까지 자동화한 관제 시스템입니다.
 
@@ -138,7 +138,7 @@
 
 ---
 
-### Battery Insight - SOH Android
+### <img src="https://github.com/user-attachments/assets/2e46ef7b-5d75-4ec2-9381-2aad808971c5" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;Battery Insight - SOH Android
 
 > 스마트폰으로 배터리의 전압·전류·온도·잔량 데이터를 수집해 서버로 전송하고, AI가 분석한 배터리 수명(SOH) 결과를 실시간으로 확인하는 Android 진단 앱입니다.
 
