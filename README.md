@@ -7,7 +7,7 @@
 
   ### Backend & Mobile Developer
 
-  Spring Boot 백엔드와 Android·iOS 앱을 개발합니다. 실시간 데이터 처리부터 배포 자동화와 성능 검증까지 맡아 왔습니다.
+  Spring Boot로 서버를 개발하고 Kotlin과 Swift로 차량·모바일 앱을 만듭니다.<br>화면에서 보낸 요청이 서버와 DB를 거치는 과정을 추적하고, 부하 테스트로 개선 효과를 확인합니다.
 
   <br/>
 
@@ -70,11 +70,11 @@
 
 > 본사와 지점이 자동차 부품의 주문과 재고를 관리하는 ERP입니다. 5인 팀에서 부품·알림 서비스와 AWS 인프라를 맡았습니다.
 
-- 구매·판매·재고에서 공통으로 쓰는 부품 조회 API와 단가 변경 이력 구현
-- 주문·재고 알림 전송에 실패하면 Outbox에서 재시도하고, 이벤트 ID와 수신자 사번으로 중복 저장 방지
-- 입고 알림 직후 직원 40명의 목록 조회가 한꺼번에 몰려 [SSE 변경 신호를 4명씩 10ms 간격으로 분산](https://github.com/Hyundai-Autoever-4th-ERP/erp-notification/pull/30)
-- DB 연결 풀을 6개로 유지한 AWS 250명 부하 테스트에서 **알림 목록 API 응답 시간(p95) 58.2% 단축** (77.56ms → 32.39ms)
-- Jenkins Shared Library로 6개 서비스의 빌드·블루그린 배포·롤백 절차 통합
+- 구매·판매·재고 서비스에서 함께 쓰는 부품 조회 API와 단가 변경 이력 관리 기능 구현
+- 주문·재고 알림 전송 실패 시 Outbox에서 재시도하고, 이벤트 ID와 수신자 사번으로 중복 저장 방지
+- 입고 알림을 받은 직원 40명의 화면이 동시에 목록을 조회해 [SSE 신호를 4명씩 10ms 간격으로 전송](https://github.com/Hyundai-Autoever-4th-ERP/erp-notification/pull/30)
+- AWS 250명 부하 테스트에서 DB 연결을 최대 6개로 유지하며 **알림 목록 API 응답 시간(p95) 58.2% 단축** (77.56ms → 32.39ms)
+- Jenkins Shared Library로 6개 서비스의 빌드·블루그린 배포·롤백 절차를 통합하고 [새 버전 전환 여부를 자동 검증](https://github.com/Hyundai-Autoever-4th-ERP/infra/pull/94)
 
 **Tech**<br>
 `Java`, `Spring Boot`, `PostgreSQL`, `Redis`, `SSE`, `Docker`, `AWS EC2`, `Amazon RDS`, `Jenkins`, `Prometheus`, `Grafana`, `k6`
@@ -85,12 +85,12 @@
 
 ### <img src="https://raw.githubusercontent.com/majung-team/majung-web/a4f6434a79cc7815b9fe994e916aea4c0779e8e2/favicon.svg" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;마중 · Majung
 
-> 차로 누군가를 데리러 갈 때, 차량 내비게이션의 위치·도착 예정 시간을 기다리는 사람의 휴대폰에 실시간으로 공유하고 탑승 준비 상태와 만날 장소를 주고받는 서비스입니다.
+> 기다리는 사람은 휴대폰에서 차가 언제 도착하는지 보고, 운전자는 내비게이션에서 상대가 준비됐는지 확인합니다. 픽업 서버와 차량 앱, iOS 앱을 개발했습니다.
 
-- Pleos NaviHelper로 목적지·경유지·도착 예정 시간을 읽고 차량 앱에 반영
-- 픽업 초대·요청·대기열과 위치 공유 권한 구현, SSE·Web Push로 탑승자 웹·iOS 실시간 상태 갱신
-- SwiftUI · ActivityKit 기반 iOS 앱(잠금화면 Live Activity·외부 지도 연동) 구현 및 병렬 UI 테스트 CI 구성
-- SDK 타임아웃과 앱 재실행 시 픽업 복구 처리, GCP Blue/Green 무중단 배포와 DB 백업·복원 검증
+- Pleos NaviHelper에서 경로 재탐색 완료 신호가 누락되면 [같은 목적지를 5초 이상 간격으로 두 번 확인한 뒤 위치 공유를 재개](https://github.com/majung-team/majung-vehicle-app/pull/11)하도록 구현
+- 탑승자 웹과 iOS에서 SSE 신호를 받으면 최신 픽업 상태를 조회하고, [iOS 재연결 직후에도 상태를 다시 확인](https://github.com/majung-team/majung-ios/pull/35)
+- 웹에서는 Web Push로 차량 도착을 알리고, iOS에서는 ActivityKit으로 마지막으로 받은 도착 예정 시간을 잠금 화면에 표시
+- [차량 앱 재실행 시 진행 중인 픽업 복구](https://github.com/majung-team/majung-vehicle-app/pull/5), GCP 블루그린 배포 및 DB 백업·복원 검증
 
 **Tech**  
 `Kotlin`, `Android Automotive OS`, `Pleos Connect`, `Swift`, `SwiftUI`, `ActivityKit`, `Spring Boot`, `PostgreSQL`, `SSE`, `Web Push`, `GCP`, `GitHub Actions`
@@ -104,11 +104,11 @@
 
 ### <img src="https://raw.githubusercontent.com/hyundai-autoever-team3/fleaflea-frontend/8cac4512669335a47ecbaf67c8544c61d217193b/public/mascot/flea.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;FleaFlea · 플리플리
 
-> 지인끼리 플리마켓을 열어 물건을 거래하고, 거래한 물건 기록을 도감처럼 함께 관리하는 서비스입니다.
+> 지인끼리 플리마켓을 열어 물건을 거래하고 소장품을 도감에 기록하는 서비스입니다. 마켓·상품·채팅 백엔드와 GCP 배포를 맡았습니다.
 
-- 마켓·도감 변경에 Redisson 분산 락과 DB 잠금을 적용하고 동시 요청 검증
-- 상품 댓글·대댓글 API와 마켓 참여자·작성자 권한 구현
-- GCP와 GitHub Actions로 Blue/Green 무중단 배포 및 DB 백업·복원 자동화 구성
+- 같은 마켓의 제목과 소개글을 동시에 수정하면 한쪽 변경이 사라지는 문제를 Redis 분산 락과 PostgreSQL 행 잠금으로 해결
+- [동시 수정 요청을 100쌍씩 3회 테스트](https://github.com/hyundai-autoever-team3/fleaflea-backend/pull/169)한 결과, 적용 전 회당 92~93건이던 **변경 유실이 적용 후 3회 모두 0건**
+- [Redisson으로 도감 거래까지 잠금 적용](https://github.com/hyundai-autoever-team3/fleaflea-backend/pull/193), 물건을 교환할 때는 두 아이템의 잠금을 항상 같은 순서로 획득
 
 **Tech**  
 `Java`, `Spring Boot`, `PostgreSQL`, `Redis`, `Redisson`, `Docker`, `GCP`, `GitHub Actions`, `k6`
@@ -121,13 +121,13 @@
 
 ### <img src="https://raw.githubusercontent.com/jaewoongyoo/2026_Capstone_Team1/fc3075a0376274061367999e9059b7b78266405b/frontend/public/favicon.svg" width="32" align="absmiddle" alt="">&nbsp;&nbsp;Industrial Equipment Monitoring & MCP AI Automation Dashboard
 
-> 공장 설비의 센서 상태를 대시보드에서 실시간으로 확인하고, 자연어 채팅만으로 장비 조회부터 대시보드 위젯 편집까지 자동화한 관제 시스템입니다.
+> 공장 설비의 상태를 실시간으로 확인하고 채팅으로 대시보드를 편집할 수 있는 관제 시스템입니다. 센서 데이터 수집과 대시보드 API 개발, 서버 배포를 맡았습니다.
 
-- SECS/GEM 장비의 센서 데이터를 MQTT로 수집하고, 새 장비·센서가 연결되면 자동 등록되도록 구현
-- Redis로 최신 설비 상태를 캐싱하고 WebSocket(STOMP)으로 대시보드 화면을 실시간 갱신
-- MCP Server를 연동해 자연어 명령으로 장비·센서 조회 및 위젯 생성·수정·삭제 자동화
-- Spring Boot 기반 장비·센서·대시보드·위젯 도메인 API 및 AWS EC2·Docker 운영 환경 구성
-- GitHub Actions 기반 테스트·빌드, EC2 자동 배포, 서비스 재시작 및 헬스체크 자동화
+- SECS/GEM 장비의 센서 값을 MQTT로 수집하고, 새로 연결된 장비와 센서를 자동 등록
+- Redis에 최신 측정값을 저장하고 WebSocket(STOMP)으로 대시보드를 실시간 갱신
+- MCP 서버를 연동해 채팅으로 장비·센서를 조회하고 대시보드 위젯을 추가·수정·삭제하는 기능 구현
+- Spring Boot로 장비·센서·대시보드·위젯 API를 개발하고 AWS EC2에 Docker로 배포
+- GitHub Actions로 테스트와 빌드부터 EC2 배포 후 서비스 상태 확인까지 자동화
 
 **Tech**  
 `Java`, `Spring Boot`, `Spring Security`, `JWT`, `JPA`, `PostgreSQL`, `Redis`, `MQTT`, `Kafka`, `RabbitMQ`, `WebSocket`, `Docker`, `AWS EC2`, `GitHub Actions`, `MCP`
@@ -140,13 +140,13 @@
 
 ### <img src="https://github.com/user-attachments/assets/2e46ef7b-5d75-4ec2-9381-2aad808971c5" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;Battery Insight - SOH Android
 
-> 스마트폰으로 배터리의 전압·전류·온도·잔량 데이터를 수집해 서버로 전송하고, AI가 분석한 배터리 수명(SOH) 결과를 실시간으로 확인하는 Android 진단 앱입니다.
+> 스마트폰에서 배터리 데이터를 수집해 서버로 보내고 배터리 건강 상태(SOH)를 확인하는 Android 앱입니다. 측정값 수집·전송 기능과 진단 화면을 개발했습니다.
 
-- Jetpack Compose로 로그인, 배터리 등록·선택, 실시간 진단 대시보드, SOH 결과 및 커뮤니티 화면 구현
-- BatteryManager API로 전압·전류·온도·잔량(SOC)을 수집하고 ViewModel·Repository 계층으로 상태 관리
-- Foreground Service·WorkManager·BootReceiver로 앱이 백그라운드에 있어도 끊기지 않게 진단 유지
-- AWS IoT MQTT 실시간 전송과 네트워크 장애 시 HTTP fallback 전송 흐름 구성
-- Room DB로 진단 세션·로그를 로컬 저장하고 스키마 마이그레이션 이슈 해결
+- Jetpack Compose로 배터리 등록·선택, 실시간 측정값과 진단 결과를 보여 주는 화면 구현
+- BatteryManager로 전압·전류·온도·잔량을 수집하고 ViewModel과 Repository로 화면 상태와 데이터 처리 분리
+- Foreground Service로 백그라운드에서 측정을 이어가고 WorkManager와 BootReceiver로 작업 재개 처리
+- AWS IoT에 MQTT로 측정값을 보내고 전송 실패 시 HTTP로 재시도
+- Room에 진단 이력과 로그를 저장하고 DB 스키마 변경 시 발생한 마이그레이션 문제 해결
 
 **Tech**  
 `Kotlin`, `Jetpack Compose`, `Android`, `Room`, `Ktor Client`, `MQTT`, `WorkManager`, `Foreground Service`, `REST API`
@@ -158,9 +158,9 @@
 
 ## Focus On
 
-- 실시간 데이터 수집, 저장, 캐싱, 브로드캐스트 흐름 설계
-- Spring Boot 기반 REST API와 인증/권한 처리
-- Android·iOS 앱의 백그라운드 작업, 로컬 저장소, 서버 연동
-- 부하 테스트와 모니터링 지표로 DB 연결 대기와 API 응답 지연 원인 분석
-- 블루그린 배포 자동화와 배포 실패 시 이전 버전 복구
-- Swagger, Wiki, README를 통한 문서화와 협업 가능한 개발 흐름
+- 단체 알림 직후 한꺼번에 몰리는 목록 조회 요청 분산
+- 같은 데이터를 여러 사용자가 수정할 때 변경 유실을 막는 동시성 제어
+- 차량과 모바일 앱의 연결이 끊기거나 앱이 종료된 뒤 진행 상태 복구
+- 부하 테스트와 모니터링을 통한 API 지연 원인 분석 및 개선 효과 검증
+- 새 버전 배포 후 실제 업무 API 검증과 장애 시 이전 버전 복구
+- 팀원이 같은 문제를 재현할 수 있도록 테스트 조건과 검증 절차 문서화
