@@ -96,7 +96,10 @@
 `Kotlin`, `Android Automotive OS`, `Pleos Connect`, `Swift`, `SwiftUI`, `ActivityKit`, `Spring Boot`, `PostgreSQL`, `SSE`, `Web Push`, `GCP`, `GitHub Actions`
 
 [Project Repository](https://github.com/majung-team/majung)  
-[iOS Repository](https://github.com/majung-team/majung-ios)  
+[Vehicle App](https://github.com/majung-team/majung-vehicle-app)<br>
+[Backend Repository](https://github.com/majung-team/majung-backend)<br>
+[Passenger Web](https://github.com/majung-team/majung-web)<br>
+[iOS App](https://github.com/majung-team/majung-ios)<br>
 [Pickup Demo](https://github.com/majung-team/majung/blob/main/docs/pickup-demo.md)<br>
 [Project Wiki](https://github.com/majung-team/majung/wiki)
 
