@@ -7,12 +7,14 @@
 
   ### Backend & Mobile Developer
 
-  Spring Boot 기반 백엔드, Android·iOS 모바일 앱, 실시간 데이터 파이프라인을 설계하고 운영하는 개발자입니다.
+  Spring Boot 백엔드와 Android·iOS 앱을 개발합니다. 실시간 데이터 처리부터 배포 자동화와 성능 검증까지 맡아 왔습니다.
 
   <br/>
 
   [![GitHub](https://img.shields.io/badge/GitHub-SeungJunS0ng-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeungJunS0ng)
   [![Email](https://img.shields.io/badge/Email-john091122%40naver.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:john091122@naver.com)
+
+  [현대파츠 ERP](#현대파츠-erp) · [마중](#마중--majung) · [플리플리](#fleaflea--플리플리) · [설비 모니터링](#industrial-equipment-monitoring--mcp-ai-automation-dashboard) · [Battery Insight](#battery-insight---soh-android)
 </div>
 
 ---
@@ -21,6 +23,7 @@
 
 ### Backend
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=flat&logo=hibernate&logoColor=white)
@@ -35,8 +38,13 @@
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
 
 ### Mobile & Client
 
@@ -58,6 +66,23 @@
 
 ## Featured Projects
 
+### 현대파츠 ERP
+
+> 본사와 지점이 자동차 부품의 주문과 재고를 관리하는 ERP입니다. 5인 팀에서 부품·알림 서비스와 AWS 인프라를 맡았습니다.
+
+- 구매·판매·재고에서 공통으로 쓰는 부품 조회 API와 단가 변경 이력 구현
+- 주문·재고 알림 전송에 실패하면 Outbox에서 재시도하고, 이벤트 ID와 수신자 사번으로 중복 저장 방지
+- 입고 알림 직후 직원 40명의 목록 조회가 한꺼번에 몰려 [SSE 변경 신호를 4명씩 10ms 간격으로 분산](https://github.com/Hyundai-Autoever-4th-ERP/erp-notification/pull/30)
+- DB 연결 풀을 6개로 유지한 AWS 250명 부하 테스트에서 **알림 목록 API 응답 시간(p95) 58.2% 단축** (77.56ms → 32.39ms)
+- Jenkins Shared Library로 6개 서비스의 빌드·블루그린 배포·롤백 절차 통합
+
+**Tech**<br>
+`Java`, `Spring Boot`, `PostgreSQL`, `Redis`, `SSE`, `Docker`, `AWS EC2`, `Amazon RDS`, `Jenkins`, `Prometheus`, `Grafana`, `k6`
+
+[부품 서비스](https://github.com/Hyundai-Autoever-4th-ERP/erp-item) · [알림 서비스](https://github.com/Hyundai-Autoever-4th-ERP/erp-notification) · [인프라](https://github.com/Hyundai-Autoever-4th-ERP/infra) · [AWS 부하 테스트 결과](https://github.com/Hyundai-Autoever-4th-ERP/infra/wiki/business-load-test-results#알림-개선-후-aws-250명-재검증)
+
+---
+
 ### 마중 · Majung
 
 > 차로 누군가를 데리러 갈 때, 차량 내비게이션의 위치·도착 예정 시간을 기다리는 사람의 휴대폰에 실시간으로 공유하고 탑승 준비 상태와 만날 장소를 주고받는 서비스입니다.
@@ -72,7 +97,7 @@
 
 [Project Repository](https://github.com/majung-team/majung)  
 [iOS Repository](https://github.com/majung-team/majung-ios)  
-[Web Service](https://majung.cloud/account)  
+[Pickup Demo](https://github.com/majung-team/majung/blob/main/docs/pickup-demo.md)<br>
 [Project Wiki](https://github.com/majung-team/majung/wiki)
 
 ---
@@ -136,5 +161,6 @@
 - 실시간 데이터 수집, 저장, 캐싱, 브로드캐스트 흐름 설계
 - Spring Boot 기반 REST API와 인증/권한 처리
 - Android·iOS 앱의 백그라운드 작업, 로컬 저장소, 서버 연동
-- 운영 환경에서 발생하는 배포, 네트워크, 프로세스 문제 디버깅
+- 부하 테스트와 모니터링 지표로 DB 연결 대기와 API 응답 지연 원인 분석
+- 블루그린 배포 자동화와 배포 실패 시 이전 버전 복구
 - Swagger, Wiki, README를 통한 문서화와 협업 가능한 개발 흐름
