@@ -1,7 +1,11 @@
 <div align="center">
-  <h1>Seungjun Song</h1>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:0891b2,100:34d399&height=200&text=Welcome%20to%20Seungjun%27s%20GitHub&animation=fadeIn&fontColor=F8FAFC&fontSize=45" width="100%" />
 
-  <h3>Backend & Mobile Developer</h3>
+  <br>
+
+  # Seungjun Song
+
+  ### Backend & Mobile Developer
 
   Spring Boot로 서버를 개발하고 Kotlin과 Swift로 차량·모바일 앱을 만듭니다.<br>화면에서 보낸 요청이 서버와 DB를 거치는 과정을 추적하고, 부하 테스트로 개선 효과를 확인합니다.<br>현대오토에버 웹&앱 개발 스쿨 4기 수료 · 우수 프로젝트 표창 2건 (2026.12.29)
 
