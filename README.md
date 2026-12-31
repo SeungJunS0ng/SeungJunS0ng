@@ -1,17 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:0891b2,100:34d399&height=200&text=Welcome%20to%20Seungjun%27s%20GitHub&animation=fadeIn&fontColor=F8FAFC&fontSize=45" width="100%" />
-
-  <br>
-
   # Seungjun Song
 
   ### Backend & Mobile Developer
 
-  Spring Boot로 서버를 개발하고 Kotlin과 Swift로 차량·모바일 앱을 만듭니다.<br>화면에서 보낸 요청이 서버와 DB를 거치는 과정을 추적하고, 부하 테스트로 개선 효과를 확인합니다.
+  Spring Boot로 서버를 개발하고 Kotlin과 Swift로 차량·모바일 앱을 만듭니다.<br>화면에서 보낸 요청이 서버와 DB를 거치는 과정을 추적하고, 부하 테스트로 개선 효과를 확인합니다.<br>현대오토에버 웹&앱 개발 스쿨 4기 수료 · 우수 프로젝트 표창 2건 (2026.12.29)
 
   <br/>
 
   [![GitHub](https://img.shields.io/badge/GitHub-SeungJunS0ng-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeungJunS0ng)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--site--seungjun1.vercel.app-0f172a?style=flat&logo=vercel&logoColor=white)](https://portfolio-site-seungjun1.vercel.app)
   [![Email](https://img.shields.io/badge/Email-john091122%40naver.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:john091122@naver.com)
 
   [현대파츠 ERP](#현대파츠-erp) · [마중](#마중--majung) · [플리플리](#fleaflea--플리플리) · [설비 모니터링](#industrial-equipment-monitoring--mcp-ai-automation-dashboard) · [Battery Insight](#battery-insight---soh-android)
@@ -27,15 +24,15 @@
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=flat&logo=hibernate&logoColor=white)
+![Spring Cloud Gateway](https://img.shields.io/badge/Spring%20Cloud%20Gateway-6DB33F?style=flat&logo=spring&logoColor=white)
+![QueryDSL](https://img.shields.io/badge/QueryDSL-0769AD?style=flat&logoColor=white)
 
 ### Data, Messaging & Infra
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=eclipsemosquitto&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat&logo=amazonaws&logoColor=white)
 ![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
@@ -95,7 +92,7 @@
 **Tech**  
 `Kotlin`, `Android Automotive OS`, `Pleos Connect`, `Swift`, `SwiftUI`, `ActivityKit`, `Spring Boot`, `PostgreSQL`, `SSE`, `Web Push`, `GCP`, `GitHub Actions`
 
-[Project Repository](https://github.com/majung-team/majung)  
+[Web Service](https://majung.cloud) · [Project Repository](https://github.com/majung-team/majung)  
 [Vehicle App](https://github.com/majung-team/majung-vehicle-app)<br>
 [Backend Repository](https://github.com/majung-team/majung-backend)<br>
 [Passenger Web](https://github.com/majung-team/majung-web)<br>
