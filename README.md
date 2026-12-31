@@ -17,7 +17,7 @@
 
   🏆 **현대오토에버 웹&앱 개발 스쿨 4기 수료 · 우수 프로젝트 표창 2건** (2026.12.29)
 
-  [현대파츠 ERP](#현대파츠-erp) · [마중](#마중--majung) · [플리플리](#fleaflea--플리플리) · [설비 모니터링](#industrial-equipment-monitoring--mcp-ai-automation-dashboard) · [Battery Insight](#battery-insight---soh-android)
+  [현대파츠 ERP](#현대파츠-erp) · [포트폴리오·Archive](#웹-포트폴리오--기술-블로그-archive) · [마중](#마중--majung) · [플리플리](#fleaflea--플리플리) · [설비 모니터링](#industrial-equipment-monitoring--mcp-ai-automation-dashboard) · [Battery Insight](#battery-insight---soh-android)
 </div>
 
 ---
@@ -83,6 +83,21 @@
 `Java`, `Spring Boot`, `PostgreSQL`, `Redis`, `SSE`, `Docker`, `AWS EC2`, `Amazon RDS`, `Jenkins`, `Prometheus`, `Grafana`, `k6`
 
 [부품 서비스](https://github.com/Hyundai-Autoever-4th-ERP/erp-item) · [알림 서비스](https://github.com/Hyundai-Autoever-4th-ERP/erp-notification) · [인프라](https://github.com/Hyundai-Autoever-4th-ERP/infra) · [AWS 부하 테스트 결과](https://github.com/Hyundai-Autoever-4th-ERP/infra/wiki/business-load-test-results#알림-개선-후-aws-250명-재검증)
+
+---
+
+### 웹 포트폴리오 · 기술 블로그 Archive &nbsp;![우수 프로젝트 표창](https://img.shields.io/badge/🏆_우수_프로젝트_표창-FFD700?style=flat)
+
+> 프로젝트 소개와 개발 기록을 한곳에서 볼 수 있는 웹 포트폴리오·기술 블로그입니다. 공식 과제명 ‘블로그 플랫폼 구축 프로젝트’로 팀 앵무포폴단에서 제작했습니다. (2026.12)
+
+- React·TypeScript로 포트폴리오와 개발 기록 아카이브 구현, 프로젝트 카드에서 관련 트러블슈팅 기록으로 바로 이동
+- Supabase(PostgreSQL·Edge Functions)로 아카이브 글 데이터 저장·조회·관리
+- Vercel 배포로 운영 중이며, 현대오토에버 웹&앱 개발 스쿨 4기 **우수 프로젝트 표창** 수상 (2026.12.29)
+
+**Tech**  
+`React`, `TypeScript`, `Supabase`, `PostgreSQL`, `Vercel`
+
+[Web Service](https://portfolio-site-seungjun1.vercel.app) · [Archive](https://portfolio-site-seungjun1.vercel.app/archive) · [GitHub Repository](https://github.com/SeungJunS0ng/portfolio-site)
 
 ---
 
