@@ -7,13 +7,15 @@
 
   ### Backend & Mobile Developer
 
-  Spring Boot로 서버를 개발하고 Kotlin과 Swift로 차량·모바일 앱을 만듭니다.<br>화면에서 보낸 요청이 서버와 DB를 거치는 과정을 추적하고, 부하 테스트로 개선 효과를 확인합니다.<br>현대오토에버 웹&앱 개발 스쿨 4기 수료 · 우수 프로젝트 표창 2건 (2026.12.29)
+  Spring Boot로 서버를 개발하고 Kotlin과 Swift로 차량·모바일 앱을 만듭니다.<br>화면에서 보낸 요청이 서버와 DB를 거치는 과정을 추적하고, 부하 테스트로 개선 효과를 확인합니다.
 
   <br/>
 
   [![GitHub](https://img.shields.io/badge/GitHub-SeungJunS0ng-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeungJunS0ng)
   [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--site--seungjun1.vercel.app-0f172a?style=flat&logo=vercel&logoColor=white)](https://portfolio-site-seungjun1.vercel.app)
   [![Email](https://img.shields.io/badge/Email-john091122%40naver.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:john091122@naver.com)
+
+  🏆 **현대오토에버 웹&앱 개발 스쿨 4기 수료 · 우수 프로젝트 표창 2건** (2026.12.29)
 
   [현대파츠 ERP](#현대파츠-erp) · [마중](#마중--majung) · [플리플리](#fleaflea--플리플리) · [설비 모니터링](#industrial-equipment-monitoring--mcp-ai-automation-dashboard) · [Battery Insight](#battery-insight---soh-android)
 </div>
@@ -67,7 +69,7 @@
 
 ## Featured Projects
 
-### <img src="https://github.com/user-attachments/assets/4d115746-3919-4c5c-9865-19bbbc1b74d6" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;현대파츠 ERP
+### <img src="https://github.com/user-attachments/assets/4d115746-3919-4c5c-9865-19bbbc1b74d6" width="28" align="absmiddle" alt="">&nbsp;&nbsp;&nbsp;현대파츠 ERP &nbsp;![우수 프로젝트 표창](https://img.shields.io/badge/🏆_우수_프로젝트_표창-FFD700?style=flat)
 
 > 본사와 지점이 자동차 부품의 주문과 재고를 관리하는 ERP입니다. 5인 팀에서 부품·알림 서비스와 AWS 인프라를 맡았습니다.
 
