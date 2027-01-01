@@ -13,6 +13,7 @@
 
   [![GitHub](https://img.shields.io/badge/GitHub-SeungJunS0ng-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeungJunS0ng)
   [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--site--seungjun1.vercel.app-0f172a?style=flat&logo=vercel&logoColor=white)](https://portfolio-site-seungjun1.vercel.app)
+  [![2027 Daily Log](https://img.shields.io/badge/2027_Daily_Log-backend--2027--log-0891b2?style=flat&logo=markdown&logoColor=white)](https://github.com/SeungJunS0ng/backend-2027-log)
   [![Email](https://img.shields.io/badge/Email-john091122%40naver.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:john091122@naver.com)
 
   🏆 **현대오토에버 웹&앱 개발 스쿨 4기 수료 · 우수 프로젝트 표창 2건** (2026.12.29)
@@ -129,12 +130,13 @@
 
 - 같은 마켓의 제목과 소개글을 동시에 수정하면 한쪽 변경이 사라지는 문제를 Redis 분산 락과 PostgreSQL 행 잠금으로 해결
 - [동시 수정 요청을 100쌍씩 3회 테스트](https://github.com/hyundai-autoever-team3/fleaflea-backend/pull/169)한 결과, 적용 전 회당 92~93건이던 **변경 유실이 적용 후 3회 모두 0건**
+- [별도 GCP VM k6 비교 실험(129,625건)](https://github.com/hyundai-autoever-team3/fleaflea-backend/issues/186)에서 단일 마켓 100 RPS p95 중앙값 **DB 락 단독 132.68ms vs Redisson+DB 898.94ms** 트레이드오프 검증
 - [Redisson으로 도감 거래까지 잠금 적용](https://github.com/hyundai-autoever-team3/fleaflea-backend/pull/193), 물건을 교환할 때는 두 아이템의 잠금을 항상 같은 순서로 획득
 
 **Tech**  
 `Java`, `Spring Boot`, `PostgreSQL`, `Redis`, `Redisson`, `Docker`, `GCP`, `GitHub Actions`, `k6`
 
-[Backend Repository](https://github.com/hyundai-autoever-team3/fleaflea-backend)  
+[Backend Repository](https://github.com/hyundai-autoever-team3/fleaflea-backend) · [락 비교 실험](https://github.com/hyundai-autoever-team3/fleaflea-backend/issues/186)  
 [Web Service](https://fleaflea.app)  
 [Project Wiki](https://github.com/hyundai-autoever-team3/fleaflea-backend/wiki)
 
@@ -175,6 +177,12 @@
 [Android App](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS/tree/develop/android)  
 [Team Repository](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS)  
 [Project Wiki](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%A3%BC%EC%9A%94-%EB%82%B4%EC%9A%A9)
+
+---
+
+## 2027 Daily Engineering Log
+
+- **[backend-2027-log](https://github.com/SeungJunS0ng/backend-2027-log)** (`2027.01.01 ~ 2027.12.31`) — 알고리즘 · CS/면접 · SQL · 시스템 설계 · 트러블슈팅 매일 기록
 
 ---
 
