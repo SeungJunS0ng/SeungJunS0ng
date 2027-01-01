@@ -180,9 +180,9 @@
 
 ---
 
-## 2027 Daily Engineering Log
+## 2027 Study Log
 
-- **[backend-2027-log](https://github.com/SeungJunS0ng/backend-2027-log)** (`2027.01.01 ~ 2027.12.31`) — 알고리즘 · CS/면접 · SQL · 시스템 설계 · 트러블슈팅 매일 기록
+- [backend-2027-log](https://github.com/SeungJunS0ng/backend-2027-log) : 백엔드 공부와 알고리즘 풀이 기록 (2027.01 ~)
 
 ---
 
